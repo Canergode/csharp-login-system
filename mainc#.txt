@@ -1,0 +1,39 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace LoginSystem 
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Login();
+            Console.ReadLine();
+        }
+
+        private static void Login()
+        {
+            // Get credentials from user
+            Console.WriteLine("Enter your username:");
+            string username = Console.ReadLine();
+
+            Console.WriteLine("Enter your password:");
+            string password = Console.ReadLine();
+
+            // Validate using AND operator
+            if(username=="John" && password=="123")
+            {
+                Console.WriteLine("Login successful.");
+            }
+            else
+            {
+                Console.WriteLine("Invalid credentials.");
+            }
+        }
+    }
+
+}
